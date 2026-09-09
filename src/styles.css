@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- self-hosted fonts (no Google Fonts CDN) ---------- */
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('./fonts/sarabun-thai-400-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('./fonts/sarabun-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('./fonts/sarabun-thai-500-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('./fonts/sarabun-latin-500-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('./fonts/sarabun-thai-600-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('./fonts/sarabun-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url('./fonts/sarabun-thai-700-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Sarabun';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url('./fonts/sarabun-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Kanit';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('./fonts/kanit-thai-500-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Kanit';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('./fonts/kanit-latin-500-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Kanit';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('./fonts/kanit-thai-600-normal.woff2') format('woff2');
+  unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC;
+}
+@font-face {
+  font-family: 'Kanit';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('./fonts/kanit-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* ---------- app theme ---------- */
+:root {
+  --et-bg: #F8F6F1;
+  --et-ink: #2B2620;
+  --et-green: #1F7A5C;
+  --et-green-dark: #195f49;
+  --et-red: #BE4B3F;
+}
+html { background: var(--et-bg); }
+body {
+  margin: 0;
+  background: var(--et-bg);
+  /* iOS standalone: keep content clear of the notch and home indicator */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  -webkit-text-size-adjust: 100%;
+}
+.et-root { font-family: 'Sarabun', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--et-bg); color: var(--et-ink); }
+.et-display { font-family: 'Kanit', 'Sarabun', sans-serif; }
+.et-ink-soft { color: #6B6355; }
+.et-income { color: var(--et-green); }
+.et-income-bg { background: #E7F3EE; }
+.et-expense { color: var(--et-red); }
+.et-expense-bg { background: #FBEAE8; }
+.et-budget { color: #453F8C; }
+.et-budget-bg { background: #EBEAF6; }
+.et-btn-primary { background: var(--et-green); color: #fff; }
+.et-btn-primary:hover { background: var(--et-green-dark); }
+.et-btn-primary:disabled { opacity: .4; }
+.et-fab { background: var(--et-green); bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
+.et-fab:hover { background: var(--et-green-dark); }
+@media (min-width: 640px) {
+  .et-fab { bottom: calc(2rem + env(safe-area-inset-bottom)); }
+}
+
+/* Bottom-sheet modals need to clear the iOS home indicator too */
+.et-sheet { padding-bottom: calc(1.25rem + env(safe-area-inset-bottom)); }
+
+/* Kill the 300ms tap delay / double-tap zoom on controls */
+button, input, select { touch-action: manipulation; }
+
+/* Chrome/Safari: stop number inputs showing spinners on desktop */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; }
+
+/* Update + install bars injected by main.jsx */
+.et-bar {
+  position: fixed; left: 50%; transform: translateX(-50%);
+  z-index: 60; display: flex; align-items: center; gap: .75rem;
+  padding: .625rem 1rem; border-radius: .75rem;
+  font-family: 'Sarabun', sans-serif; font-size: .875rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+.et-bar[hidden] { display: none; }
+#update-bar { top: calc(1rem + env(safe-area-inset-top)); background: var(--et-ink); color: #fff; }
+#update-bar button { background: #fff; color: var(--et-ink); border: 0; border-radius: .5rem; padding: .25rem .75rem; font-weight: 600; font-family: inherit; font-size: inherit; }
+#install-btn {
+  bottom: calc(1.5rem + env(safe-area-inset-bottom)); left: 1.5rem; transform: none;
+  background: #fff; color: var(--et-ink); border: 1px solid #E7E5E4;
+  font-weight: 500; cursor: pointer;
+}

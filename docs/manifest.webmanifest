@@ -1,0 +1,19 @@
+{
+  "name": "บัญชีรายรับ-รายจ่าย",
+  "short_name": "รายรับ-รายจ่าย",
+  "description": "บันทึกรายรับรายจ่าย คำนวณค่าใช้จ่ายเฉลี่ยต่อวัน ตามรอบเงินเดือนของคุณ",
+  "lang": "th",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F6F1",
+  "theme_color": "#1F7A5C",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

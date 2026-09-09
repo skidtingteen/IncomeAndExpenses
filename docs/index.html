@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>บัญชีรายรับ-รายจ่าย</title>
+<meta name="description" content="บันทึกรายรับรายจ่าย คำนวณค่าใช้จ่ายเฉลี่ยต่อวัน ตามรอบเงินเดือนของคุณ" />
+
+<!-- PWA -->
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="theme-color" content="#1F7A5C" />
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+
+<!-- iOS standalone -->
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="รายรับ-รายจ่าย" />
+
+<link rel="stylesheet" href="./styles.css" />
+<!-- Preload the two most-used font subsets so Thai text doesn't flash in a fallback face -->
+<link rel="preload" as="font" type="font/woff2" href="./fonts/sarabun-thai-400-normal.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="./fonts/kanit-thai-600-normal.woff2" crossorigin />
+</head>
+<body>
+<div id="root"></div>
+
+<div id="update-bar" class="et-bar" hidden>
+  <span>มีเวอร์ชันใหม่</span>
+  <button id="update-btn" type="button">อัปเดต</button>
+</div>
+<button id="install-btn" class="et-bar" type="button" hidden>ติดตั้งเป็นแอป</button>
+
+<noscript>
+  <p style="font-family: sans-serif; padding: 2rem; text-align: center;">
+    แอปนี้ต้องเปิดใช้งาน JavaScript
+  </p>
+</noscript>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
