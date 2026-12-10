@@ -3,8 +3,9 @@ import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = path.dirname(new URL(import.meta.url).pathname);
+const root = path.dirname(fileURLToPath(import.meta.url));
 const src = path.join(root, 'src');
 const out = path.join(root, 'docs');
 
@@ -62,8 +63,8 @@ for (const a of assets) hash.update(fs.readFileSync(path.join(out, a)));
 const version = hash.digest('hex').slice(0, 12);
 
 const sw = fs.readFileSync(path.join(src, 'sw.template.js'), 'utf8')
-  .replace('__VERSION__', version)
-  .replace('__PRECACHE__', JSON.stringify(precache, null, 2));
+  .replace('__VERSION__', () => version)
+  .replace('__PRECACHE__', () => JSON.stringify(precache, null, 2));
 fs.writeFileSync(path.join(out, 'sw.js'), sw);
 
 console.log(`✓ sw.js generated (version ${version}, ${precache.length} entries)`);

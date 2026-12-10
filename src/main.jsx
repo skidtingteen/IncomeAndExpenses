@@ -2,8 +2,11 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
 import './styles.css';
+import { requestPersistence } from './lib/storage.js';
 
 createRoot(document.getElementById('root')).render(<App />);
+// Ask the browser to treat our storage as persistent (not evictable under storage pressure).
+requestPersistence();
 
 /* ---------- service worker: register + handle updates ---------- */
 if ('serviceWorker' in navigator) {

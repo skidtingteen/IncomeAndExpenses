@@ -3,8 +3,9 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), 'docs');
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'docs');
 const BASE = '/app';
 const PORT = 8080;
 
@@ -25,7 +26,7 @@ http.createServer((req, res) => {
   if (rel === '' || rel.endsWith('/')) rel += 'index.html';
 
   const file = path.join(ROOT, rel);
-  if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
+  if (path.relative(ROOT, file).startsWith('..') || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
     return res.end('404');
   }
